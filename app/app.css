@@ -1,15 +1,30 @@
-@import "tailwindcss";
+@import 'tailwindcss';
+@import '@fontsource-variable/fraunces';
+@import '@fontsource-variable/noto-sans';
 
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
-    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+   --font-sans: 'Noto Sans Variable', ui-sans-serif, system-ui, sans-serif;
+   --font-title: 'Fraunces Variable', ui-serif, Georgia, serif;
+
+   --color-background: #fbfbfe;
+   --color-foreground: #2a2326;
+   --color-secondary: #afc4bc;
+   --color-accent: #8a95a9;
+   --color-accent-light: #8a95a94d; /* accent at 30% */
+   --color-muted: #696467;
+   --color-tint: #f5f2f6;
+   --color-primary: #9b627e;
+   --color-primary-hover: #8a5971;
 }
 
-html,
-body {
-  @apply bg-white dark:bg-gray-950;
+@layer base {
+   body {
+      @apply bg-background text-foreground font-sans;
+   }
 
-  @media (prefers-color-scheme: dark) {
-    color-scheme: dark;
-  }
+   h1,
+   h2,
+   h3 {
+      @apply font-title;
+   }
 }
