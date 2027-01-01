@@ -1,6 +1,7 @@
 import type { Route } from './+types/home';
 import { Container } from '~/components/Container';
 import { Hero } from '../components/Hero';
+import { ProjectsGrid } from '../components/ProjectsGrid';
 
 const colors = [
    'bg-background',
@@ -25,12 +26,7 @@ export default function Home() {
    return (
       <main>
          <Hero />
-         <section
-            id="projets"
-            className="min-h-screen scroll-mt-20 bg-tint py-20"
-         >
-            <Container>Projets</Container>
-         </section>
+         <ProjectsGrid />
          <section id="qui-suis-je" className="min-h-screen scroll-mt-20 py-20">
             <Container>Qui suis-je ?</Container>
          </section>

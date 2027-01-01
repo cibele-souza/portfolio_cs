@@ -15,6 +15,7 @@
    --color-tint: #f5f2f6;
    --color-primary: #9b627e;
    --color-primary-hover: #8a5971;
+   --color-primary-light: #b07f9a;
 }
 
 @layer base {
