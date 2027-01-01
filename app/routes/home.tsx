@@ -1,4 +1,6 @@
 import type { Route } from './+types/home';
+import { Container } from '~/components/Container';
+import { Hero } from '../components/Hero';
 
 const colors = [
    'bg-background',
@@ -21,20 +23,23 @@ export function meta({}: Route.MetaArgs) {
 
 export default function Home() {
    return (
-      <main className="p-8">
-         <h1 className="text-4xl">Portfolio title in Fraunces</h1>
-         <p className="mt-2 text-muted">A paragraph in Noto Sans.</p>
-
-         <ul className="mt-8 flex flex-wrap gap-4">
-            {colors.map((color) => (
-               <li key={color} className="text-sm">
-                  <div
-                     className={`${color} size-24 rounded border border-muted`}
-                  />
-                  {color}
-               </li>
-            ))}
-         </ul>
+      <main>
+         <Hero />
+         <section
+            id="projets"
+            className="min-h-screen scroll-mt-20 bg-tint py-20"
+         >
+            <Container>Projets</Container>
+         </section>
+         <section id="qui-suis-je" className="min-h-screen scroll-mt-20 py-20">
+            <Container>Qui suis-je ?</Container>
+         </section>
+         <section
+            id="contact"
+            className="min-h-screen scroll-mt-20 bg-accent-light py-20"
+         >
+            <Container>Contact</Container>
+         </section>
       </main>
    );
 }
